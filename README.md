@@ -19,7 +19,20 @@ index.html
   </iframe>
 </div>
 
-<style>
+.live-heading {
+  color: #d4af37;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+.live-message {
+  color: white;
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 20px;
+}<style>
 .video-container {
   width: 100%;
   max-width: 800px;
