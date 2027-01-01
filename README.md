@@ -7,7 +7,8 @@ index.html
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07172e">
-<title>KHAMB LIVE STREAMS</title>
+<h2 class="live-heading">🔴 LIVE NOW</h2>
+<p class="live-message">Watch KHAMB LIVE STREAMS broadcasts here.</p><title>KHAMB LIVE STREAMS</title>
 
 <div class="video-container">
   <iframe
