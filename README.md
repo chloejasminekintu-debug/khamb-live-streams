@@ -9,6 +9,30 @@ index.html
 <meta name="theme-color" content="#07172e">
 <title>KHAMB LIVE STREAMS</title>
 
+<div class="video-container">
+  <iframe
+    src="https://www.youtube.com/embed/IQUaLpMWQ7o"
+    title="KHAMB LIVE STREAMS"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<style>
+.video-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  aspect-ratio: 16 / 9;
+}
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 12px;
+}
+</style>
+
 <style>
 * { box-sizing: border-box; }
 body {
