@@ -4,109 +4,175 @@ index.html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10264A">
-  <title>KHAMB LIVE STREAMS</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f4f6fa;
-      color: #10264a;
-    }
-    header {
-      background: #10264a;
-      color: white;
-      padding: 22px 15px;
-      text-align: center;
-      border-bottom: 4px solid #d6a83d;
-    }
-    header h1 { color: #f4ca62; margin: 0; }
-    nav { margin-top: 15px; }
-    nav a {
-      color: white;
-      margin: 8px;
-      text-decoration: none;
-    }
-    .hero {
-      text-align: center;
-      padding: 55px 15px;
-      background: #183b6b;
-      color: white;
-    }
-    .hero h2 { font-size: 32px; }
-    .button {
-      display: inline-block;
-      padding: 13px 22px;
-      background: #d6a83d;
-      color: #10264a;
-      text-decoration: none;
-      border-radius: 7px;
-      font-weight: bold;
-    }
-    .section {
-      text-align: center;
-      padding: 30px 15px;
-    }
-    .card {
-      background: white;
-      padding: 22px;
-      margin: 15px auto;
-      max-width: 420px;
-      border-radius: 12px;
-      box-shadow: 0 2px 10px #0001;
-    }
-    footer {
-      background: #10264a;
-      color: white;
-      padding: 25px;
-      text-align: center;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07172e">
+<title>KHAMB LIVE STREAMS</title>
+
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #07172e;
+  color: white;
+}
+header {
+  padding: 20px;
+  background: #102b50;
+  border-bottom: 3px solid #d6aa45;
+  text-align: center;
+}
+.logo {
+  color: #e8bd5c;
+  font-size: 25px;
+  font-weight: bold;
+}
+header p { margin-bottom: 5px; }
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 15px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+}
+.hero {
+  padding: 75px 20px;
+  text-align: center;
+  background: linear-gradient(140deg,#102b50,#07172e);
+}
+.hero h1 {
+  color: #e8bd5c;
+  font-size: 36px;
+}
+.hero p { line-height: 1.7; }
+.btn {
+  display: inline-block;
+  background: #d6aa45;
+  color: #07172e;
+  padding: 14px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+section {
+  padding: 35px 18px;
+  text-align: center;
+}
+h2 { color: #e8bd5c; }
+.card {
+  background: #102b50;
+  border: 1px solid #344d6c;
+  border-radius: 12px;
+  padding: 25px 15px;
+  margin: 15px auto;
+  max-width: 500px;
+}
+.live {
+  color: #ff5555;
+  font-weight: bold;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 14px;
+  max-width: 850px;
+  margin: auto;
+}
+.category {
+  background: #102b50;
+  padding: 25px 10px;
+  border-radius: 10px;
+}
+footer {
+  background: #102b50;
+  padding: 30px 15px;
+  text-align: center;
+  border-top: 3px solid #d6aa45;
+}
+footer a { color: #e8bd5c; }
+</style>
 </head>
+
 <body>
 
 <header>
-  <h1>KHAMB LIVE STREAMS</h1>
+  <div class="logo">KHAMB LIVE STREAMS</div>
   <p>WATCH • CONNECT • EXPERIENCE</p>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#live">Live</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
 </header>
 
-<section class="hero" id="home">
-  <h2>Your World. Live.</h2>
-  <p>Experience church, music, events and entertainment.</p>
-  <a href="#live" class="button">WATCH LIVE</a>
-</section>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#live">Live</a>
+  <a href="#channels">Channels</a>
+  <a href="#library">Videos</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-<section class="section" id="live">
-  <h2>Live Streaming</h2>
+<div class="hero" id="home">
+  <h1>YOUR WORLD. LIVE.</h1>
+  <p>
+    Your destination for live broadcasting,
+    entertainment, ministry, events and more.
+  </p>
+  <a href="#live" class="btn">EXPLORE LIVE STREAMS</a>
+</div>
+
+<section id="live">
+  <h2>LIVE NOW</h2>
   <div class="card">
-    <h3>Stay Connected</h3>
-    <p>Our live broadcasts will appear here.</p>
-    <p>Coming Soon!</p>
+    <p class="live">● LIVE BROADCASTING</p>
+    <h3>KHAMB LIVE CHANNEL</h3>
+    <p>Our live broadcast player will appear here.</p>
+    <p>Stay tuned for upcoming broadcasts.</p>
   </div>
 </section>
 
-<section class="section" id="about">
-  <h2>About KHAMB</h2>
-  <p>KHAMB LIVE STREAMS brings people together through live broadcasting and digital entertainment.</p>
+<section id="channels">
+  <h2>OUR CHANNELS</h2>
+  <div class="grid">
+    <div class="category">📺 YouTube Live</div>
+    <div class="category">📱 Facebook Live</div>
+    <div class="category">🎵 Music</div>
+    <div class="category">⛪ Ministry</div>
+  </div>
 </section>
 
-<section class="section" id="contact">
-  <h2>Contact Us</h2>
-  <p>Connect with KHAMB LIVE STREAMS.</p>
+<section id="library">
+  <h2>VIDEO LIBRARY</h2>
+  <div class="card">
+    <h3>Watch and Enjoy</h3>
+    <p>Recorded programmes and past broadcasts will be available here.</p>
+  </div>
+</section>
+
+<section>
+  <h2>OUR MISSION</h2>
+  <div class="card">
+    <p>
+      Connecting people through broadcasting,
+      education, entertainment and inspiration.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>CONTACT KHAMB</h2>
+  <div class="card">
+    <p>Welcome to KHAMB LIVE STREAMS.</p>
+    <p>Connect with us for enquiries and partnerships.</p>
+  </div>
 </section>
 
 <footer>
-  <p>© 2027 KHAMB LIVE STREAMS</p>
+  <h3>KHAMB LIVE STREAMS</h3>
   <p>WATCH • CONNECT • EXPERIENCE</p>
+  <p>© 2027 KHAMB LIVE STREAMS</p>
 </footer>
 
 </body>
